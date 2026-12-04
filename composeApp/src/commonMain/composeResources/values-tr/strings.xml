@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hint_ring">DOKUN EKLE · KAYDIR AYARLA · BASILI TUT DOLDUR ·</string>
+    <string name="unit_ml">ml</string>
+    <string name="orb_add">%1$d ml ekle</string>
+    <string name="orb_increase">50 ml artır</string>
+    <string name="orb_decrease">50 ml azalt</string>
+    <plurals name="days_logged">
+        <item quantity="other">%1$d gün kaydedildi</item>
+    </plurals>
+    <string name="feedback_release_to_set">Ayarlamak için bırak</string>
+    <string name="feedback_release_to_add">Eklemek için bırak</string>
+    <string name="feedback_added">%1$d ml eklendi</string>
+    <string name="feedback_undo">Geri al</string>
+    <string name="feedback_save_failed">Kaydedilemedi. Tekrar dene.</string>
+    <string name="reminder_title_1">Bir bardak su?</string>
+    <string name="reminder_title_2">Su içme zamanı?</string>
+    <string name="reminder_title_3">Su molası?</string>
+    <string name="reminder_title_4">Bir bardak suya ne dersin?</string>
+    <string name="reminder_add">%1$d ml ekle</string>
+    <string name="reminder_later">Sonra</string>
+    <plurals name="days_logged_reminder">
+        <item quantity="other">%1$d gün kaydedildi. Günlük hatırlatmayı aç</item>
+    </plurals>
+    <string name="orb_reset">Bugünü sıfırla</string>
+    <string name="feedback_tap_to_reset">Bugünü sıfırlamak için dokun</string>
+    <string name="feedback_release_then_reset">Bırak, sonra sıfırlamak için dokun</string>
+    <string name="feedback_day_reset">Bugün sıfırlandı</string>
+    <string name="thousands_separator">.</string>
+    <string name="amount_ml">%1$s ml</string>
+    <string name="today_total">Bugün: %1$s</string>
+    <string name="scale_litres">%1$d L</string>
+</resources>

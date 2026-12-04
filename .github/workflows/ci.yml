@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [develop]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: mono-water-app
+      - id: bksd
+        run: echo "ref=$(cat mono-water-app/bksd.ref)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: burakkarabekir/bksd
+          ref: ${{ steps.bksd.outputs.ref }}
+          path: bksd
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - working-directory: mono-water-app
+        run: ./gradlew :androidApp:assembleDebug testAndroidHostTest checkComposeStability ktlintCheck detekt
+
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: mono-water-app
+      - id: bksd
+        run: echo "ref=$(cat mono-water-app/bksd.ref)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: burakkarabekir/bksd
+          ref: ${{ steps.bksd.outputs.ref }}
+          path: bksd
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - working-directory: mono-water-app
+        run: ./gradlew iosSimulatorArm64Test :composeApp:linkDebugFrameworkIosSimulatorArm64

@@ -1,0 +1,284 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Beyond-2L.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Beyond 2 litres · Play (starts at 1,750 ml: tap twice)",
+      "w": 390,
+      "x": 470,
+      "y": 1928
+    },
+    "Busy-Day-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Busy day · Dark",
+      "w": 390,
+      "x": 2940,
+      "y": 0
+    },
+    "Busy-Day.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Busy day · Light",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    },
+    "Cap-Closed.dc.html": {
+      "h": 520,
+      "page": "empty-day",
+      "title": "Cap · Closed",
+      "w": 390,
+      "x": 0,
+      "y": 2892
+    },
+    "Cap-Open.dc.html": {
+      "h": 520,
+      "page": "empty-day",
+      "title": "Cap · Open",
+      "w": 390,
+      "x": 940,
+      "y": 2892
+    },
+    "Cap-Play.dc.html": {
+      "h": 520,
+      "is_interactive": true,
+      "page": "empty-day",
+      "title": "Cap · Play: tap the cap",
+      "w": 390,
+      "x": 1410,
+      "y": 2892
+    },
+    "Cap-Unscrewing.dc.html": {
+      "h": 520,
+      "page": "empty-day",
+      "title": "Cap · Unscrewing",
+      "w": 390,
+      "x": 470,
+      "y": 2892
+    },
+    "Empty-Day-Dark-B.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Empty day · Dark B (navy)",
+      "w": 390,
+      "x": 1880,
+      "y": 0
+    },
+    "Empty-Day-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Empty day · Dark A (graphite)",
+      "w": 390,
+      "x": 1410,
+      "y": 0
+    },
+    "Empty-Day.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Empty day · Light",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "First-Glass-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "First glass of the day · Dark",
+      "w": 390,
+      "x": 2940,
+      "y": 964
+    },
+    "First-Glass.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "First glass of the day · Light",
+      "w": 390,
+      "x": 470,
+      "y": 964
+    },
+    "First-Launch-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "First launch · Dark",
+      "w": 390,
+      "x": 2470,
+      "y": 964
+    },
+    "First-Launch.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "First launch · Light",
+      "w": 390,
+      "x": 0,
+      "y": 964
+    },
+    "Partway-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Partway · Dark",
+      "w": 390,
+      "x": 2470,
+      "y": 0
+    },
+    "Partway.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Partway · Light",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "Pouring-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Pouring (press and hold) · Dark",
+      "w": 390,
+      "x": 3880,
+      "y": 964
+    },
+    "Pouring.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Pouring (press and hold) · Light",
+      "w": 390,
+      "x": 1410,
+      "y": 964
+    },
+    "Reminder-Notification-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Reminder notification · Dark",
+      "w": 390,
+      "x": 3410,
+      "y": 1928
+    },
+    "Reminder-Notification.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Reminder notification · Light",
+      "w": 390,
+      "x": 940,
+      "y": 1928
+    },
+    "Reminder-Permission-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Reminder prompt (count swaps with a bell) · Dark",
+      "w": 390,
+      "x": 2470,
+      "y": 1928
+    },
+    "Reminder-Permission.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Reminder prompt (count swaps with a bell) · Light",
+      "w": 390,
+      "x": 0,
+      "y": 1928
+    },
+    "Reset-C-Orb-Stop.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Reset C · Swipe the orb down to Reset (chosen · Play)",
+      "w": 390,
+      "x": 940,
+      "y": 3532
+    },
+    "Reset-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Reset today (the Reset stop) · Dark",
+      "w": 390,
+      "x": 1410,
+      "y": 3532
+    },
+    "Swiping-Dark.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Swiping to adjust · Dark",
+      "w": 390,
+      "x": 3410,
+      "y": 964
+    },
+    "Swiping.dc.html": {
+      "h": 844,
+      "page": "empty-day",
+      "radius": 40,
+      "title": "Swiping to adjust · Light",
+      "w": 390,
+      "x": 940,
+      "y": 964
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-02T17:55:18Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {},
+  "order": [
+    "Empty-Day.dc.html",
+    "Partway.dc.html",
+    "Busy-Day.dc.html",
+    "Empty-Day-Dark.dc.html",
+    "First-Launch.dc.html",
+    "First-Glass.dc.html",
+    "Swiping.dc.html",
+    "Pouring.dc.html",
+    "Reminder-Permission.dc.html",
+    "Reminder-Notification.dc.html",
+    "Empty-Day-Dark-B.dc.html",
+    "Cap-Closed.dc.html",
+    "Cap-Unscrewing.dc.html",
+    "Cap-Open.dc.html",
+    "Cap-Play.dc.html",
+    "Partway-Dark.dc.html",
+    "Busy-Day-Dark.dc.html",
+    "First-Launch-Dark.dc.html",
+    "First-Glass-Dark.dc.html",
+    "Swiping-Dark.dc.html",
+    "Pouring-Dark.dc.html",
+    "Reminder-Permission-Dark.dc.html",
+    "Reminder-Notification-Dark.dc.html",
+    "Beyond-2L.dc.html",
+    "Reset-C-Orb-Stop.dc.html",
+    "Reset-Dark.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "empty-day",
+      "name": "Empty day"
+    }
+  ],
+  "title": "Water app MVP: the single screen"
+}

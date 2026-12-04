@@ -1,0 +1,57 @@
+# Store listing
+
+Draft text for Google Play and the App Store. The app's name is MonoWater (chosen 2026-12-04; "Mono" is the family prefix for later apps). The store title adds a descriptor; the name under the icon is `MonoWater`. Character limits are the stores' own.
+
+## English
+
+- **Name** (30): MonoWater: Water Tracker
+- **Short description / subtitle** (Play 80, App Store 30): One tap to log a glass of water.
+  - App Store subtitle: One-tap water log
+- **Keywords** (App Store, 100): water,hydration,drink,tracker,reminder,glass,bottle,daily,habit,log
+
+**Full description**
+
+MonoWater is a water log with one control.
+
+Tap to add a glass. Swipe to change the amount. Hold to pour.
+
+The bottle on screen starts each day out of focus and sharpens as you drink. At two litres it is clear. That is the whole chart.
+
+- One tap logs a glass, from a cold start, with nothing in the way
+- Undo right after any entry
+- A day counter for the days you logged
+- One gentle reminder a day at the time you usually start, and it backs off if you ignore it
+- Light and dark themes that follow your phone
+- English and Turkish
+
+No account. No ads. Your entries stay on your phone.
+
+## Türkçe
+
+- **Ad** (30): MonoWater: Su Takibi
+- **Kısa açıklama** (80): Tek dokunuşla bir bardak su kaydet.
+  - App Store alt başlığı: Tek dokunuşla su kaydı
+- **Anahtar kelimeler** (100): su,su takibi,su içme,hatırlatıcı,bardak,şişe,günlük,alışkanlık,sağlık
+
+**Tam açıklama**
+
+MonoWater, tek kontrolü olan bir su günlüğü.
+
+Eklemek için dokun. Miktarı değiştirmek için kaydır. Doldurmak için basılı tut.
+
+Ekrandaki şişe her güne bulanık başlar ve sen su içtikçe netleşir. İki litrede berraktır. Bütün grafik bu.
+
+- Tek dokunuş bir bardak kaydeder; uygulama açılır açılmaz, araya hiçbir şey girmeden
+- Her kayıttan hemen sonra geri al
+- Kayıt yaptığın günleri sayan bir sayaç
+- Günde tek ve nazik bir hatırlatma, genelde başladığın saatte; yok sayarsan seyrekleşir
+- Telefonunu izleyen açık ve koyu tema
+- Türkçe ve İngilizce
+
+Hesap yok. Reklam yok. Kayıtların telefonunda kalır.
+
+## Not written yet
+
+- Screenshots for both stores (phone sizes each store asks for) and the Play feature graphic.
+- Category (suggested: Health & Fitness) and content rating answers.
+- Support address and marketing URL.

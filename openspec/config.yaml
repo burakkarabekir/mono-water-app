@@ -1,0 +1,34 @@
+schema: careful-planning
+
+context: |
+  This repo is the water app, MonoWater, an Android and iOS
+  app built with Compose Multiplatform on the bksd SDKs. bksd is a sibling
+  checkout (../bksd) consumed through a Gradle composite build; bksd never
+  depends on the app, and a change to bksd is planned in bksd's own OpenSpec.
+  The brief is docs/monowater-v1-brief.md, the design spec is
+  docs/monowater-design-handoff.md, and the reference artboards are in
+  docs/monowater-design/reference/. When the spec and a reference file
+  disagree, the reference file wins. Behaviour neither covers is asked, not
+  invented.
+  The careful-planning schema was copied from bksd: where its instructions
+  speak of published libraries, a sample app or a Public API section, read
+  them as "the app" and skip what only applies to an SDK.
+
+rules:
+  proposal:
+    - Name the brief section or open question the change settles
+  specs:
+    - One capability per user-visible area of the app
+    - Describe what a person using the app can observe, not internals
+  design:
+    - Mark every expect/actual declaration and say what each platform does
+    - List each new dependency, and say whether it comes from bksd's version catalog
+    - Name any code that looks shareable across apps as a candidate for bksd
+  tasks:
+    - Each task group ends with its tests
+    - The last group runs the app's gates
+
+operations:
+  apply:
+    guidance:
+      - Commit after each task group once the gates pass

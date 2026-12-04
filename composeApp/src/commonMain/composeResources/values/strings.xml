@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hint_ring">TAP TO ADD · SWIPE TO ADJUST · HOLD TO POUR ·</string>
+    <string name="unit_ml">ml</string>
+    <string name="orb_add">Add %1$d ml</string>
+    <string name="orb_increase">Increase by 50 ml</string>
+    <string name="orb_decrease">Decrease by 50 ml</string>
+    <plurals name="days_logged">
+        <item quantity="one">%1$d day logged</item>
+        <item quantity="other">%1$d days logged</item>
+    </plurals>
+    <string name="feedback_release_to_set">Release to set</string>
+    <string name="feedback_release_to_add">Release to add</string>
+    <string name="feedback_added">Added %1$d ml</string>
+    <string name="feedback_undo">Undo</string>
+    <string name="feedback_save_failed">Couldn’t save. Try again.</string>
+    <string name="reminder_title_1">A glass of water?</string>
+    <string name="reminder_title_2">Time for some water?</string>
+    <string name="reminder_title_3">Water break?</string>
+    <string name="reminder_title_4">How about a glass of water?</string>
+    <string name="reminder_add">Add %1$d ml</string>
+    <string name="reminder_later">Later</string>
+    <plurals name="days_logged_reminder">
+        <item quantity="one">%1$d day logged. Turn on a daily reminder</item>
+        <item quantity="other">%1$d days logged. Turn on a daily reminder</item>
+    </plurals>
+    <string name="orb_reset">Reset today</string>
+    <string name="feedback_tap_to_reset">Tap to reset today</string>
+    <string name="feedback_release_then_reset">Release, then tap to reset</string>
+    <string name="feedback_day_reset">Today reset</string>
+    <string name="thousands_separator">,</string>
+    <string name="amount_ml">%1$s ml</string>
+    <string name="today_total">Today: %1$s</string>
+    <string name="scale_litres">%1$d L</string>
+</resources>
