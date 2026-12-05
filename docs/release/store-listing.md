@@ -52,6 +52,11 @@ Hesap yok. Reklam yok. Kayıtların telefonunda kalır.
 
 ## Not written yet
 
-- Screenshots for both stores (phone sizes each store asks for) and the Play feature graphic.
+- App Store screenshots (iPhone sizes) and the Play feature graphic (1024 × 500).
+
+## Play graphics
+
+- Icon: `play/icon-512.png`, scaled from the iOS 1024 px icon.
+- Phone screenshots, 1080 × 1920, per language in `play/screenshots/en-GB` and `play/screenshots/tr-TR`: light with the scale, light blurred, dark with the scale, dark blurred. Taken on the Medium_Phone emulator (debug build, display resized to 9:16, status bar in demo mode) after five 250 ml glasses.
 - Category (suggested: Health & Fitness) and content rating answers.
 - Support address and marketing URL.
