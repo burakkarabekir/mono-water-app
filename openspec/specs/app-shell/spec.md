@@ -18,11 +18,11 @@ The app SHALL install and run on Android 8 (API 26) and later and on iOS 16 and 
 - **THEN** it installs and opens the water screen
 
 ### Requirement: App identity
-The app SHALL be installed under the ID `com.bksd.mono.water` on both platforms and SHALL show the name "Water" under its own icon, a picture of the bottle.
+The app SHALL be installed under the ID `com.bksd.mono.water` on both platforms and SHALL show the name "MonoWater" under its own icon, a picture of the bottle.
 
 #### Scenario: Installed app
 - **WHEN** the app is installed
-- **THEN** the launcher or home screen shows it as "Water" with the bottle icon
+- **THEN** the launcher or home screen shows it as "MonoWater" with the bottle icon
 
 ### Requirement: Cold start
 The app SHALL show the water screen as its first and only screen, with no splash content, onboarding, sign-in or permission prompt before it.

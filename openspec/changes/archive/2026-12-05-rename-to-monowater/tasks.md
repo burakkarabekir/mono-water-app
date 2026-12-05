@@ -8,4 +8,4 @@
 ## 2. Texts
 
 - [x] 2.1 Use the new name in the store listing, privacy policy, checklist and AGENTS.md
-- [ ] 2.2 Regenerate and republish the privacy policy pages; verify the published pages show the new name
+- [x] 2.2 Regenerate and republish the privacy policy pages; verify the published pages show the new name
