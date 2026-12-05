@@ -55,7 +55,7 @@ Hesap yok. Reklam yok. Kayıtların telefonunda kalır.
 - Per language in `appstore/screenshots/en-GB` and `appstore/screenshots/tr-TR`, in the same order as on Play: light with the scale, light blurred, dark with the scale, dark blurred. Taken on simulators from a Release build of 0.1.1 after five 250 ml glasses, status bar overridden to 9:41 with full signal and battery.
 - `iphone-6.9/`: 1320 × 2868, iPhone 6.9-inch slot, portrait.
 - `ipad-13/`: 2752 × 2064, iPad 13-inch slot, landscape. Portrait leaves a large empty band between the bottle and the orb, so landscape was used. The simulator ran with Full Screen Apps (no window resize grip). The iPad status bar shows the date in English on the Turkish shots too.
-- Not uploaded to App Store Connect yet.
+- Uploaded to App Store Connect on 2026-12-06 (app "Mono: Water Tracker", bundle ID `com.bksd.mono.water`, SKU `monowater`, iOS 1.0, en-GB primary plus Turkish) for both languages: the iPhone 6.9-inch set in the large-display slot, the iPad set in the iPad 13-inch slot, and copies scaled to 1206 × 2622 in the required iPhone 6.3-inch (medium display) slot. The scaled copies are not kept in the repo.
 
 ## Play graphics
 
