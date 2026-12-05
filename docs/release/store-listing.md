@@ -74,3 +74,13 @@ Saved in Play Console on 2026-12-05, not yet sent for review:
 - Health apps: Nutrition and weight management. Target audience: 13–15, 16–17, 18+.
 - Data safety: collects or shares no data.
 - Content rating (IARC, all other app types, every answer No): ESRB Everyone, PEGI 3, USK all ages, ClassInd all ages.
+
+## App Store Connect settings
+
+Saved in App Store Connect on 2026-12-06 for iOS 1.0, not submitted:
+
+- App Information: subtitle "One-tap water log" / "Tek dokunuşla su kaydı", Turkish name "Mono: Su Takibi"; category Health & Fitness; content rights: no third-party content; age rating 4+ (every questionnaire answer No or None, including Health or Wellness Topics, since the app gives no advice).
+- Version page, both languages: description and keywords from this file; support URL the privacy policy site (`/tr/` for Turkish); copyright "2026 bksd"; no sign-in required; App Review notes explain the controls and that data stays on the device. Release: automatically after approval (Apple's default).
+- App Privacy: privacy policy URL per language; Data Not Collected; published.
+- Pricing: free (USD base); available in all 175 countries or regions.
+- Still open: App Review contact (Apple requires a phone number with the country code), a build, EU trader status, and the China mainland requirements if it stays in the list.
