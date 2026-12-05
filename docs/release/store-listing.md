@@ -52,11 +52,12 @@ Hesap yok. Reklam yok. Kayıtların telefonunda kalır.
 
 ## Not written yet
 
-- App Store screenshots (iPhone sizes) and the Play feature graphic (1024 × 500).
+- App Store screenshots (iPhone sizes).
 
 ## Play graphics
 
 - Icon: `play/icon-512.png`, scaled from the iOS 1024 px icon.
+- Feature graphic: `play/feature-graphic-en-GB.png` and `play/feature-graphic-tr-TR.png`, 1024 × 500, no alpha. Made by `play/make_feature_graphic.py` (bottle from `docs/app-icon/make_icon.py`, Outfit font embedded), rendered with `qlmanage` on a 1024 square and cropped with `sips -c 500 1024`.
 - Phone screenshots, 1080 × 1920, per language in `play/screenshots/en-GB` and `play/screenshots/tr-TR`: light with the scale, light blurred, dark with the scale, dark blurred. Taken on the Medium_Phone emulator (debug build, display resized to 9:16, status bar in demo mode) after five 250 ml glasses.
 - Tablet and foldable screenshots in the same folders, taken the same way with the display resized: `tablet7-*` 1080 × 1920 at 288 dpi (600 dp wide), `tablet10-*` 2560 × 1440 at 320 dpi, `fold-1` unfolded 1:1 (1800 × 1800), `fold-2` unfolded 4:3 (2400 × 1800), `fold-3` outer screen 10:16 (1080 × 1728), `fold-4` unfolded 1:1 dark. The tablet and foldable status-bar clock was not set by demo mode.
 - Uploaded to the Play listing draft on 2026-12-05 for en-GB and tr-TR: icon, phone, 7-inch, 10-inch and foldable slots.
