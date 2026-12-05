@@ -7,6 +7,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.toPixelMap
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.UriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ComposeUiTest
@@ -20,6 +22,7 @@ import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performKeyInput
 import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTouchInput
@@ -339,5 +342,28 @@ class WaterScreenUiTest {
             show(WaterUiState(totalMl = 2_000, scene = sceneFor(2_000)), nativeBlur = false)
             waitForIdle()
             assertThat(framePixels()).isEqualTo(native)
+        }
+
+    @Test
+    fun `the info icon opens the privacy policy`() =
+        runComposeUiTest {
+            val opened = mutableListOf<String>()
+            val uriHandler =
+                object : UriHandler {
+                    override fun openUri(uri: String) {
+                        opened += uri
+                    }
+                }
+            setContent {
+                CompositionLocalProvider(LocalUriHandler provides uriHandler) {
+                    ProvideMonoWaterTheme(useDark = false) {
+                        Box(modifier = Modifier.requiredSize(390.dp, 844.dp)) {
+                            WaterScreen(state = WaterUiState(), onIntent = {})
+                        }
+                    }
+                }
+            }
+            onNodeWithContentDescription("Privacy policy").assertIsDisplayed().performClick()
+            assertThat(opened).containsExactly("https://burakkarabekir.github.io/water-legal/")
         }
 }

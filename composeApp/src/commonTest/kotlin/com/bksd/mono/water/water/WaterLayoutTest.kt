@@ -30,6 +30,8 @@ class WaterLayoutTest {
         assertThat(result.orbTopLeft.y).isEqualTo(632.dp)
         assertThat(result.counterTopLeft.x).isEqualTo(322.dp)
         assertThat(result.counterTopLeft.y).isEqualTo(56.dp)
+        assertThat(result.privacyTopLeft.x).isEqualTo(24.dp)
+        assertThat(result.privacyTopLeft.y).isEqualTo(56.dp)
     }
 
     @Test
@@ -80,6 +82,7 @@ class WaterLayoutTest {
     fun `large insets push the counter and the orb inward`() {
         val result = layout(390, 844, WaterInsets(top = 59.dp, bottom = 34.dp))
         assertThat(result.counterTopLeft.y).isEqualTo(71.dp)
+        assertThat(result.privacyTopLeft.y).isEqualTo(71.dp)
         assertThat(result.orbTopLeft.y).isEqualTo(616.dp)
         assertThat(result.orbTopLeft.y - result.bottleBaseCenter.y).isGreaterThanOrEqualTo(15.9.dp)
     }

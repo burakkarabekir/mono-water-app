@@ -148,6 +148,7 @@ fun WaterScreen(
                         ).width(feedbackWidth),
             )
         }
+        PrivacyButton(modifier = Modifier.offset(x = layout.privacyTopLeft.x, y = layout.privacyTopLeft.y))
     }
 }
 

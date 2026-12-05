@@ -36,6 +36,7 @@ data class WaterLayout(
     val floorY: Dp,
     val orbTopLeft: DpOffset,
     val counterTopLeft: DpOffset,
+    val privacyTopLeft: DpOffset,
     val scaleEndLimit: Dp,
 )
 
@@ -81,6 +82,7 @@ private fun tabletopLayout(
     val top = max(ShortTopPadding, insets.top + TopInsetMargin)
     val bottom = max(ShortTopPadding, insets.bottom + EdgeInsetMargin)
     val endPadding = max(dimens.contentSide, insets.end + EdgeInsetMargin)
+    val startPadding = max(dimens.contentSide, insets.start + EdgeInsetMargin)
     val orbBlockHeight = dimens.orbSize + dimens.orbFeedbackGap + dimens.feedbackHeight
     val bottleBottom = fold.hingeTop - HingeGap
     val scale = ((bottleBottom - top) / dimens.bottleHeight).coerceAtMost(1f)
@@ -100,6 +102,7 @@ private fun tabletopLayout(
         floorY = baseY - dimens.floorAboveBase * scale,
         orbTopLeft = DpOffset((window.width - dimens.orbSize) / 2, lowerTop + (lowerHeight - orbBlockHeight) / 2),
         counterTopLeft = DpOffset(window.width - endPadding - dimens.counterSize, top),
+        privacyTopLeft = DpOffset(startPadding, top),
         scaleEndLimit = window.width - max(EdgeInsetMargin, insets.end + EdgeInsetMargin),
     )
 }
@@ -135,6 +138,7 @@ fun waterLayout(
             floorY = baseY - dimens.floorAboveBase * tallScale,
             orbTopLeft = DpOffset((window.width - dimens.orbSize) / 2, tallOrbTop),
             counterTopLeft = DpOffset(window.width - endPadding - dimens.counterSize, topPadding),
+            privacyTopLeft = DpOffset(startPadding, topPadding),
             scaleEndLimit = window.width - max(EdgeInsetMargin, insets.end + EdgeInsetMargin),
         )
     }
@@ -162,6 +166,7 @@ fun waterLayout(
         floorY = baseY - dimens.floorAboveBase * scale,
         orbTopLeft = DpOffset(orbLeft, orbTop),
         counterTopLeft = DpOffset(window.width - endPadding - dimens.counterSize, shortTop),
+        privacyTopLeft = DpOffset(startPadding, shortTop),
         scaleEndLimit = orbLeft - EdgeInsetMargin,
     )
 }

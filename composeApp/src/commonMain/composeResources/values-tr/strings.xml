@@ -30,4 +30,6 @@
     <string name="amount_ml">%1$s ml</string>
     <string name="today_total">Bugün: %1$s</string>
     <string name="scale_litres">%1$d L</string>
+    <string name="privacy_policy">Gizlilik politikası</string>
+    <string name="privacy_policy_url">https://burakkarabekir.github.io/water-legal/tr/</string>
 </resources>
