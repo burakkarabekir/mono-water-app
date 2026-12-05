@@ -24,3 +24,6 @@ DerivedData/
 keystore.properties
 *.jks
 *.keystore
+
+# Bundles and APKs that Android Studio writes when signing by hand
+androidApp/release/
