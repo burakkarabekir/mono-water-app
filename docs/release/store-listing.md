@@ -77,10 +77,12 @@ Saved in Play Console on 2026-12-05, not yet sent for review:
 
 ## App Store Connect settings
 
-Saved in App Store Connect on 2026-12-06 for iOS 1.0, not submitted:
+Saved in App Store Connect on 2026-12-06 for iOS 1.0 and submitted for review the same day with build 0.1.1 (1):
 
 - App Information: subtitle "One-tap water log" / "Tek dokunuşla su kaydı", Turkish name "Mono: Su Takibi"; category Health & Fitness; content rights: no third-party content; age rating 4+ (every questionnaire answer No or None, including Health or Wellness Topics, since the app gives no advice).
 - Version page, both languages: description and keywords from this file; support URL the privacy policy site (`/tr/` for Turkish); copyright "2026 bksd"; no sign-in required; App Review notes explain the controls and that data stays on the device. Release: automatically after approval (Apple's default).
 - App Privacy: privacy policy URL per language; Data Not Collected; published.
 - Pricing: free (USD base); available in 174 countries or regions: all except China mainland, removed because it needs an ICP filing, a security assessment and an AIGC declaration.
-- Still open: App Review contact (Apple requires a phone number with the country code), a build, and EU trader status.
+- App Review contact filled in by the publisher (Apple requires a phone number with the country code).
+- App Compliance: EU Digital Services Act non-trader; regulated medical device declared by the publisher.
+- Build: 0.1.1 (1), archived and uploaded from Xcode by the publisher, team 453KQ39ZDL, `ITSAppUsesNonExemptEncryption` NO.
