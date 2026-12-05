@@ -50,9 +50,12 @@ Ekrandaki şişe her güne bulanık başlar ve sen su içtikçe netleşir. İki 
 
 Hesap yok. Reklam yok. Kayıtların telefonunda kalır.
 
-## Not written yet
+## App Store screenshots
 
-- App Store screenshots (iPhone sizes).
+- Per language in `appstore/screenshots/en-GB` and `appstore/screenshots/tr-TR`, in the same order as on Play: light with the scale, light blurred, dark with the scale, dark blurred. Taken on simulators from a Release build of 0.1.1 after five 250 ml glasses, status bar overridden to 9:41 with full signal and battery.
+- `iphone-6.9/`: 1320 × 2868, iPhone 6.9-inch slot, portrait.
+- `ipad-13/`: 2752 × 2064, iPad 13-inch slot, landscape. Portrait leaves a large empty band between the bottle and the orb, so landscape was used. The simulator ran with Full Screen Apps (no window resize grip). The iPad status bar shows the date in English on the Turkish shots too.
+- Not uploaded to App Store Connect yet.
 
 ## Play graphics
 
