@@ -61,5 +61,13 @@ Hesap yok. Reklam yok. Kayıtların telefonunda kalır.
 - Phone screenshots, 1080 × 1920, per language in `play/screenshots/en-GB` and `play/screenshots/tr-TR`: light with the scale, light blurred, dark with the scale, dark blurred. Taken on the Medium_Phone emulator (debug build, display resized to 9:16, status bar in demo mode) after five 250 ml glasses.
 - Tablet and foldable screenshots in the same folders, taken the same way with the display resized: `tablet7-*` 1080 × 1920 at 288 dpi (600 dp wide), `tablet10-*` 2560 × 1440 at 320 dpi, `fold-1` unfolded 1:1 (1800 × 1800), `fold-2` unfolded 4:3 (2400 × 1800), `fold-3` outer screen 10:16 (1080 × 1728), `fold-4` unfolded 1:1 dark. The tablet and foldable status-bar clock was not set by demo mode.
 - Uploaded to the Play listing draft on 2026-12-05 for en-GB and tr-TR: icon, phone, 7-inch, 10-inch and foldable slots.
-- Category (suggested: Health & Fitness) and content rating answers.
-- Support address and marketing URL.
+
+## Play store settings and app content
+
+Saved in Play Console on 2026-12-05, not yet sent for review:
+
+- Category Health & fitness, tag Health & fitness.
+- Contact email: the publisher Gmail from the privacy policy; website: the privacy policy site; no phone.
+- Health apps: Nutrition and weight management. Target audience: 13–15, 16–17, 18+.
+- Data safety: collects or shares no data.
+- Content rating (IARC, all other app types, every answer No): ESRB Everyone, PEGI 3, USK all ages, ClassInd all ages.
