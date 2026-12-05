@@ -4,7 +4,7 @@ Draft text for Google Play and the App Store. The app's name is MonoWater (chose
 
 ## English
 
-- **Name** (30): MonoWater: Water Tracker
+- **Name** (30): Mono: Water Tracker
 - **Short description / subtitle** (Play 80, App Store 30): One tap to log a glass of water.
   - App Store subtitle: One-tap water log
 - **Keywords** (App Store, 100): water,hydration,drink,tracker,reminder,glass,bottle,daily,habit,log
@@ -28,7 +28,7 @@ No account. No ads. Your entries stay on your phone.
 
 ## Türkçe
 
-- **Ad** (30): MonoWater: Su Takibi
+- **Ad** (30): Mono: Su Takibi
 - **Kısa açıklama** (80): Tek dokunuşla bir bardak su kaydet.
   - App Store alt başlığı: Tek dokunuşla su kaydı
 - **Anahtar kelimeler** (100): su,su takibi,su içme,hatırlatıcı,bardak,şişe,günlük,alışkanlık,sağlık
