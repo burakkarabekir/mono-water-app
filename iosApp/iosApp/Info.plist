@@ -13,6 +13,8 @@
 		<string>en</string>
 		<string>tr</string>
 	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>UILaunchScreen</key>
 	<dict/>
 </dict>
